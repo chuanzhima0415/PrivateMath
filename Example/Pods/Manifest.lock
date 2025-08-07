@@ -1,0 +1,16 @@
+PODS:
+  - PrivateMath (0.1.0)
+
+DEPENDENCIES:
+  - PrivateMath (from `../`)
+
+EXTERNAL SOURCES:
+  PrivateMath:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  PrivateMath: 2266832e6a0eaff244a05bf0a4b74a40a8b41a16
+
+PODFILE CHECKSUM: 0e2269bfef77a1f281e13e99570b709258f3ee22
+
+COCOAPODS: 1.13.0

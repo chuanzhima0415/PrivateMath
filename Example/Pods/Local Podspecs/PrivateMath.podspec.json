@@ -1,0 +1,22 @@
+{
+  "name": "PrivateMath",
+  "version": "0.1.0",
+  "summary": "A short description of PrivateMath.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/chuanzhima0415/PrivateMath",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "chuanzhima0415": "chuanzhima0415@gmail.com"
+  },
+  "source": {
+    "git": "https://github.com/chuanzhima0415/PrivateMath.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "PrivateMath/Classes/**/*"
+}
