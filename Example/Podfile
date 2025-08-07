@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '10.0'
+
+target 'PrivateMath_Example' do
+  pod 'PrivateMath', :path => '../'
+
+  target 'PrivateMath_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end
