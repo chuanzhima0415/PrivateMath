@@ -22,6 +22,8 @@ klsdhjklasbfcjkahsbfjhbsajhdfbjsahbdfjhbasj csad
 s.description 一定要比 s.summary 要成很多
 我的很长 你忍一下
                        DESC
+                       
+  s.swift_version = '5.0'
 
   s.homepage         = 'https://github.com/chuanzhima0415/PrivateMath'
   # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
