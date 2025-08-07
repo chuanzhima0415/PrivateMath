@@ -9,7 +9,7 @@
 Pod::Spec.new do |s|
   s.name             = 'PrivateMath'
   s.version          = '0.1.0'
-  s.summary          = 'A short description of PrivateMath.'
+  s.summary          = 'PrivateMath.'
 
 # This description is used to generate tags and improve search results.
 #   * Think: What does it do? Why did you write it? What is the focus?
@@ -18,7 +18,9 @@ Pod::Spec.new do |s|
 #   * Finally, don't worry about the indent, CocoaPods strips it!
 
   s.description      = <<-DESC
-TODO: Add long description of the pod here.
+klsdhjklasbfcjkahsbfjhbsajhdfbjsahbdfjhbasj csad
+s.description 一定要比 s.summary 要成很多
+我的很长 你忍一下
                        DESC
 
   s.homepage         = 'https://github.com/chuanzhima0415/PrivateMath'
@@ -28,7 +30,7 @@ TODO: Add long description of the pod here.
   s.source           = { :git => 'https://github.com/chuanzhima0415/PrivateMath.git', :tag => s.version.to_s }
   # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
 
-  s.ios.deployment_target = '10.0'
+  s.ios.deployment_target = '12.0'
 
   s.source_files = 'PrivateMath/Classes/**/*'
   
